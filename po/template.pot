@@ -1,0 +1,582 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-13 05:16+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: package/contents/ui/CompactRepresentation.qml:70
+msgid "Unavailable"
+msgstr ""
+
+#: package/contents/ui/CompactRepresentation.qml:70
+#: package/contents/ui/main.qml:70
+msgid "Loading…"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:106
+#: package/contents/ui/WeatherCard.qml:112 package/contents/ui/main.qml:84
+msgid "Refresh"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:114
+msgid "Settings"
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:84 package/contents/ui/main.qml:66
+msgid "Weather"
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:95
+msgid "More options"
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:115
+msgid "Show in Celsius"
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:115
+msgid "Show in Fahrenheit"
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:118
+#: package/contents/ui/WeatherCard.qml:393 package/contents/ui/main.qml:95
+msgid "See full forecast"
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:119
+msgid "Customize widget"
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:176
+msgid "Feels like %1"
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:184
+msgid "H %1  L %2"
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:223
+msgid "Air quality"
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:231
+msgid "Wind"
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:238
+msgid "Humidity"
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:240
+msgid "Dew point %1"
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:245
+msgid "Visibility"
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:251
+msgid "Pressure"
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:257
+msgid "UV index"
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:269
+#: package/contents/ui/configGeneral.qml:191
+msgid "Hourly"
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:270
+#: package/contents/ui/configGeneral.qml:191
+msgid "Daily"
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:360
+msgid "Couldn't get the weather (%1). Check your connection."
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:361
+msgid "Getting the latest weather…"
+msgstr ""
+
+#: package/contents/ui/WeatherCard.qml:374
+msgid "Updated %1"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:71
+msgctxt "weather condition"
+msgid "Sunny"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:71
+msgctxt "weather condition"
+msgid "Clear"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:72
+msgctxt "weather condition"
+msgid "Mostly sunny"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:72
+msgctxt "weather condition"
+msgid "Mostly clear"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:73
+msgctxt "weather condition"
+msgid "Partly sunny"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:73
+msgctxt "weather condition"
+msgid "Partly cloudy"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:74
+msgctxt "weather condition"
+msgid "Cloudy"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:75
+msgctxt "weather condition"
+msgid "Fog"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:76
+msgctxt "weather condition"
+msgid "Freezing fog"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:77
+msgctxt "weather condition"
+msgid "Light drizzle"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:78
+msgctxt "weather condition"
+msgid "Drizzle"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:79
+msgctxt "weather condition"
+msgid "Heavy drizzle"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:80
+msgctxt "weather condition"
+msgid "Freezing drizzle"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:81
+msgctxt "weather condition"
+msgid "Light rain"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:82
+msgctxt "weather condition"
+msgid "Rain"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:83
+msgctxt "weather condition"
+msgid "Heavy rain"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:84
+msgctxt "weather condition"
+msgid "Freezing rain"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:85
+msgctxt "weather condition"
+msgid "Light snow"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:86
+msgctxt "weather condition"
+msgid "Snow"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:87
+msgctxt "weather condition"
+msgid "Heavy snow"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:88
+msgctxt "weather condition"
+msgid "Snow grains"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:89
+msgctxt "weather condition"
+msgid "Light rain showers"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:90
+msgctxt "weather condition"
+msgid "Rain showers"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:91
+msgctxt "weather condition"
+msgid "Heavy rain showers"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:92
+msgctxt "weather condition"
+msgid "Snow showers"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:93
+msgctxt "weather condition"
+msgid "Thunderstorms"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:94
+msgctxt "weather condition"
+msgid "Thunderstorms with hail"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:95
+msgctxt "weather condition"
+msgid "Mostly cloudy"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:105
+msgctxt "UV index level"
+msgid "Low"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:106
+msgctxt "UV index level"
+msgid "Moderate"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:107
+msgctxt "UV index level"
+msgid "High"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:108
+msgctxt "UV index level"
+msgid "Very high"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:109
+msgctxt "UV index level"
+msgid "Extreme"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:114
+msgctxt "air quality"
+msgid "Good"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:115
+msgctxt "air quality"
+msgid "Moderate"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:116
+msgctxt "air quality"
+msgid "Unhealthy for sensitive groups"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:117
+msgctxt "air quality"
+msgid "Unhealthy"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:118
+msgctxt "air quality"
+msgid "Very unhealthy"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:119
+msgctxt "air quality"
+msgid "Hazardous"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:138
+msgctxt "unit"
+msgid "mph"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:138
+msgctxt "unit"
+msgid "m/s"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:138
+msgctxt "unit"
+msgid "km/h"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:143
+msgctxt "compass"
+msgid "N"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:143
+msgctxt "compass"
+msgid "NE"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:143
+msgctxt "compass"
+msgid "E"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:143
+msgctxt "compass"
+msgid "SE"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:144
+msgctxt "compass"
+msgid "S"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:144
+msgctxt "compass"
+msgid "SW"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:144
+msgctxt "compass"
+msgid "W"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:144
+msgctxt "compass"
+msgid "NW"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:150
+msgctxt "unit"
+msgid "in"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:151
+msgctxt "unit"
+msgid "mb"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:157
+msgctxt "unit"
+msgid "mi"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:158
+msgctxt "unit"
+msgid "km"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:180
+#: package/contents/ui/WeatherModel.qml:195
+msgid "No rain expected in the next 12 hours"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:189
+msgid "Rain is expected to continue for the next hour"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:190
+msgid "Rain likely around %1"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:194
+msgid "Rain likely tomorrow"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:214
+msgid "No connection"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:228
+msgid "Current location"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:241
+msgid "Bangkok"
+msgstr ""
+
+#: package/contents/ui/WeatherModel.qml:345
+msgctxt "forecast day"
+msgid "Today"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:41
+msgid "Search failed. Check your connection."
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:49
+msgid "No places found."
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:52
+msgid "Search failed."
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:63
+msgid "Location:"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:64
+msgid "Detect my location automatically (by IP address)"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:70
+msgid "%1  (%2, %3)"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:71
+msgid "No place chosen yet"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:77
+msgid "Find a place:"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:81
+msgid "City name, e.g. Bangkok"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:86
+msgid "Search"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:130
+msgid "Temperature:"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:131
+msgid "Celsius (°C)"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:131
+msgid "Fahrenheit (°F)"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:135
+msgid "Wind speed:"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:136
+msgid "km/h"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:136
+msgid "mph"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:136
+msgid "m/s"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:140
+msgid "Pressure:"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:141
+msgid "Millibars (mb)"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:141
+msgid "Inches of mercury (in)"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:145
+msgid "Update every:"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:149
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: package/contents/ui/configGeneral.qml:157
+msgid "In the panel show:"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:158
+msgid "Icon, temperature and condition"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:158
+msgid "Icon and temperature"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:162
+msgid "Board theme:"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:163
+msgid "Follow Plasma colours"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:163
+msgid "Light"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:163
+msgid "Dark"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:166
+msgid "Acrylic tint:"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:181
+msgid ""
+"Lower values let more of the blurred desktop show through. The blur itself "
+"is drawn by KWin: keep the Blur desktop effect on and use a Plasma style "
+"with translucent popups."
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:185
+msgid "Board:"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:186
+msgid "Show the clock at the top, like the Windows Widgets board"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:190
+msgid "Forecast opens on:"
+msgstr ""
+
+#: package/contents/ui/main.qml:51
+msgctxt "web search query"
+msgid "weather"
+msgstr ""
+
+#: package/contents/ui/main.qml:69
+msgid "High %1  Low %2"
+msgstr ""
+
+#: package/contents/ui/main.qml:89
+msgid "Show in °F"
+msgstr ""
+
+#: package/contents/config/config.qml:6
+msgid "General"
+msgstr ""

@@ -1,0 +1,573 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_com.github.patchont.winweather\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: package/contents/ui/CompactRepresentation.qml:70
+msgid "Unavailable"
+msgstr "ไม่พร้อมใช้งาน"
+
+#: package/contents/ui/CompactRepresentation.qml:70
+#: package/contents/ui/main.qml:70
+msgid "Loading…"
+msgstr "กำลังโหลด…"
+
+#: package/contents/ui/FullRepresentation.qml:106
+#: package/contents/ui/WeatherCard.qml:112 package/contents/ui/main.qml:84
+msgid "Refresh"
+msgstr "รีเฟรช"
+
+#: package/contents/ui/FullRepresentation.qml:114
+msgid "Settings"
+msgstr "การตั้งค่า"
+
+#: package/contents/ui/WeatherCard.qml:84 package/contents/ui/main.qml:66
+msgid "Weather"
+msgstr "สภาพอากาศ"
+
+#: package/contents/ui/WeatherCard.qml:95
+msgid "More options"
+msgstr "ตัวเลือกเพิ่มเติม"
+
+#: package/contents/ui/WeatherCard.qml:115
+msgid "Show in Celsius"
+msgstr "แสดงเป็นเซลเซียส"
+
+#: package/contents/ui/WeatherCard.qml:115
+msgid "Show in Fahrenheit"
+msgstr "แสดงเป็นฟาเรนไฮต์"
+
+#: package/contents/ui/WeatherCard.qml:118
+#: package/contents/ui/WeatherCard.qml:393 package/contents/ui/main.qml:95
+msgid "See full forecast"
+msgstr "ดูการพยากรณ์ทั้งหมด"
+
+#: package/contents/ui/WeatherCard.qml:119
+msgid "Customize widget"
+msgstr "ปรับแต่งวิดเจ็ต"
+
+#: package/contents/ui/WeatherCard.qml:176
+msgid "Feels like %1"
+msgstr "รู้สึกเหมือน %1"
+
+#: package/contents/ui/WeatherCard.qml:184
+msgid "H %1  L %2"
+msgstr "สูงสุด %1  ต่ำสุด %2"
+
+#: package/contents/ui/WeatherCard.qml:223
+msgid "Air quality"
+msgstr "คุณภาพอากาศ"
+
+#: package/contents/ui/WeatherCard.qml:231
+msgid "Wind"
+msgstr "ลม"
+
+#: package/contents/ui/WeatherCard.qml:238
+msgid "Humidity"
+msgstr "ความชื้น"
+
+#: package/contents/ui/WeatherCard.qml:240
+msgid "Dew point %1"
+msgstr "จุดน้ำค้าง %1"
+
+#: package/contents/ui/WeatherCard.qml:245
+msgid "Visibility"
+msgstr "ทัศนวิสัย"
+
+#: package/contents/ui/WeatherCard.qml:251
+msgid "Pressure"
+msgstr "ความกดอากาศ"
+
+#: package/contents/ui/WeatherCard.qml:257
+msgid "UV index"
+msgstr "ดัชนี UV"
+
+#: package/contents/ui/WeatherCard.qml:269
+#: package/contents/ui/configGeneral.qml:191
+msgid "Hourly"
+msgstr "รายชั่วโมง"
+
+#: package/contents/ui/WeatherCard.qml:270
+#: package/contents/ui/configGeneral.qml:191
+msgid "Daily"
+msgstr "รายวัน"
+
+#: package/contents/ui/WeatherCard.qml:360
+msgid "Couldn't get the weather (%1). Check your connection."
+msgstr "ไม่สามารถดึงข้อมูลสภาพอากาศได้ (%1) โปรดตรวจสอบการเชื่อมต่อ"
+
+#: package/contents/ui/WeatherCard.qml:361
+msgid "Getting the latest weather…"
+msgstr "กำลังดึงข้อมูลสภาพอากาศล่าสุด…"
+
+#: package/contents/ui/WeatherCard.qml:374
+msgid "Updated %1"
+msgstr "อัปเดตเมื่อ %1"
+
+#: package/contents/ui/WeatherModel.qml:71
+msgctxt "weather condition"
+msgid "Sunny"
+msgstr "แดดจัด"
+
+#: package/contents/ui/WeatherModel.qml:71
+msgctxt "weather condition"
+msgid "Clear"
+msgstr "ท้องฟ้าแจ่มใส"
+
+#: package/contents/ui/WeatherModel.qml:72
+msgctxt "weather condition"
+msgid "Mostly sunny"
+msgstr "แดดเป็นส่วนใหญ่"
+
+#: package/contents/ui/WeatherModel.qml:72
+msgctxt "weather condition"
+msgid "Mostly clear"
+msgstr "ท้องฟ้าโปร่งเป็นส่วนใหญ่"
+
+#: package/contents/ui/WeatherModel.qml:73
+msgctxt "weather condition"
+msgid "Partly sunny"
+msgstr "มีแดดบางส่วน"
+
+#: package/contents/ui/WeatherModel.qml:73
+msgctxt "weather condition"
+msgid "Partly cloudy"
+msgstr "มีเมฆบางส่วน"
+
+#: package/contents/ui/WeatherModel.qml:74
+msgctxt "weather condition"
+msgid "Cloudy"
+msgstr "มีเมฆมาก"
+
+#: package/contents/ui/WeatherModel.qml:75
+msgctxt "weather condition"
+msgid "Fog"
+msgstr "หมอก"
+
+#: package/contents/ui/WeatherModel.qml:76
+msgctxt "weather condition"
+msgid "Freezing fog"
+msgstr "หมอกน้ำแข็ง"
+
+#: package/contents/ui/WeatherModel.qml:77
+msgctxt "weather condition"
+msgid "Light drizzle"
+msgstr "ฝนปรอยเล็กน้อย"
+
+#: package/contents/ui/WeatherModel.qml:78
+msgctxt "weather condition"
+msgid "Drizzle"
+msgstr "ฝนปรอย"
+
+#: package/contents/ui/WeatherModel.qml:79
+msgctxt "weather condition"
+msgid "Heavy drizzle"
+msgstr "ฝนปรอยหนัก"
+
+#: package/contents/ui/WeatherModel.qml:80
+msgctxt "weather condition"
+msgid "Freezing drizzle"
+msgstr "ฝนปรอยเยือกแข็ง"
+
+#: package/contents/ui/WeatherModel.qml:81
+msgctxt "weather condition"
+msgid "Light rain"
+msgstr "ฝนตกเล็กน้อย"
+
+#: package/contents/ui/WeatherModel.qml:82
+msgctxt "weather condition"
+msgid "Rain"
+msgstr "ฝนตก"
+
+#: package/contents/ui/WeatherModel.qml:83
+msgctxt "weather condition"
+msgid "Heavy rain"
+msgstr "ฝนตกหนัก"
+
+#: package/contents/ui/WeatherModel.qml:84
+msgctxt "weather condition"
+msgid "Freezing rain"
+msgstr "ฝนเยือกแข็ง"
+
+#: package/contents/ui/WeatherModel.qml:85
+msgctxt "weather condition"
+msgid "Light snow"
+msgstr "หิมะตกเล็กน้อย"
+
+#: package/contents/ui/WeatherModel.qml:86
+msgctxt "weather condition"
+msgid "Snow"
+msgstr "หิมะตก"
+
+#: package/contents/ui/WeatherModel.qml:87
+msgctxt "weather condition"
+msgid "Heavy snow"
+msgstr "หิมะตกหนัก"
+
+#: package/contents/ui/WeatherModel.qml:88
+msgctxt "weather condition"
+msgid "Snow grains"
+msgstr "เกล็ดหิมะ"
+
+#: package/contents/ui/WeatherModel.qml:89
+msgctxt "weather condition"
+msgid "Light rain showers"
+msgstr "ฝนตกเป็นช่วงๆ เล็กน้อย"
+
+#: package/contents/ui/WeatherModel.qml:90
+msgctxt "weather condition"
+msgid "Rain showers"
+msgstr "ฝนตกเป็นช่วงๆ"
+
+#: package/contents/ui/WeatherModel.qml:91
+msgctxt "weather condition"
+msgid "Heavy rain showers"
+msgstr "ฝนตกหนักเป็นช่วงๆ"
+
+#: package/contents/ui/WeatherModel.qml:92
+msgctxt "weather condition"
+msgid "Snow showers"
+msgstr "หิมะตกเป็นช่วงๆ"
+
+#: package/contents/ui/WeatherModel.qml:93
+msgctxt "weather condition"
+msgid "Thunderstorms"
+msgstr "พายุฝนฟ้าคะนอง"
+
+#: package/contents/ui/WeatherModel.qml:94
+msgctxt "weather condition"
+msgid "Thunderstorms with hail"
+msgstr "พายุฝนฟ้าคะนองและลูกเห็บ"
+
+#: package/contents/ui/WeatherModel.qml:95
+msgctxt "weather condition"
+msgid "Mostly cloudy"
+msgstr "มีเมฆเป็นส่วนใหญ่"
+
+#: package/contents/ui/WeatherModel.qml:105
+msgctxt "UV index level"
+msgid "Low"
+msgstr "ต่ำ"
+
+#: package/contents/ui/WeatherModel.qml:106
+msgctxt "UV index level"
+msgid "Moderate"
+msgstr "ปานกลาง"
+
+#: package/contents/ui/WeatherModel.qml:107
+msgctxt "UV index level"
+msgid "High"
+msgstr "สูง"
+
+#: package/contents/ui/WeatherModel.qml:108
+msgctxt "UV index level"
+msgid "Very high"
+msgstr "สูงมาก"
+
+#: package/contents/ui/WeatherModel.qml:109
+msgctxt "UV index level"
+msgid "Extreme"
+msgstr "อันตราย"
+
+#: package/contents/ui/WeatherModel.qml:114
+msgctxt "air quality"
+msgid "Good"
+msgstr "ดี"
+
+#: package/contents/ui/WeatherModel.qml:115
+msgctxt "air quality"
+msgid "Moderate"
+msgstr "ปานกลาง"
+
+#: package/contents/ui/WeatherModel.qml:116
+msgctxt "air quality"
+msgid "Unhealthy for sensitive groups"
+msgstr "มีผลต่อกลุ่มเสี่ยง"
+
+#: package/contents/ui/WeatherModel.qml:117
+msgctxt "air quality"
+msgid "Unhealthy"
+msgstr "มีผลต่อสุขภาพ"
+
+#: package/contents/ui/WeatherModel.qml:118
+msgctxt "air quality"
+msgid "Very unhealthy"
+msgstr "มีผลต่อสุขภาพมาก"
+
+#: package/contents/ui/WeatherModel.qml:119
+msgctxt "air quality"
+msgid "Hazardous"
+msgstr "อันตราย"
+
+#: package/contents/ui/WeatherModel.qml:138
+msgctxt "unit"
+msgid "mph"
+msgstr "ไมล์/ชม."
+
+#: package/contents/ui/WeatherModel.qml:138
+msgctxt "unit"
+msgid "m/s"
+msgstr "ม./วิ"
+
+#: package/contents/ui/WeatherModel.qml:138
+msgctxt "unit"
+msgid "km/h"
+msgstr "กม./ชม."
+
+#: package/contents/ui/WeatherModel.qml:143
+msgctxt "compass"
+msgid "N"
+msgstr "เหนือ"
+
+#: package/contents/ui/WeatherModel.qml:143
+msgctxt "compass"
+msgid "NE"
+msgstr "ตะวันออกเฉียงเหนือ"
+
+#: package/contents/ui/WeatherModel.qml:143
+msgctxt "compass"
+msgid "E"
+msgstr "ตะวันออก"
+
+#: package/contents/ui/WeatherModel.qml:143
+msgctxt "compass"
+msgid "SE"
+msgstr "ตะวันออกเฉียงใต้"
+
+#: package/contents/ui/WeatherModel.qml:144
+msgctxt "compass"
+msgid "S"
+msgstr "ใต้"
+
+#: package/contents/ui/WeatherModel.qml:144
+msgctxt "compass"
+msgid "SW"
+msgstr "ตะวันตกเฉียงใต้"
+
+#: package/contents/ui/WeatherModel.qml:144
+msgctxt "compass"
+msgid "W"
+msgstr "ตะวันตก"
+
+#: package/contents/ui/WeatherModel.qml:144
+msgctxt "compass"
+msgid "NW"
+msgstr "ตะวันตกเฉียงเหนือ"
+
+#: package/contents/ui/WeatherModel.qml:150
+msgctxt "unit"
+msgid "in"
+msgstr "นิ้ว"
+
+#: package/contents/ui/WeatherModel.qml:151
+msgctxt "unit"
+msgid "mb"
+msgstr "มิลลิบาร์"
+
+#: package/contents/ui/WeatherModel.qml:157
+msgctxt "unit"
+msgid "mi"
+msgstr "ไมล์"
+
+#: package/contents/ui/WeatherModel.qml:158
+msgctxt "unit"
+msgid "km"
+msgstr "กม."
+
+#: package/contents/ui/WeatherModel.qml:180
+#: package/contents/ui/WeatherModel.qml:195
+msgid "No rain expected in the next 12 hours"
+msgstr "ไม่มีฝนใน 12 ชั่วโมงข้างหน้า"
+
+#: package/contents/ui/WeatherModel.qml:189
+msgid "Rain is expected to continue for the next hour"
+msgstr "คาดว่าฝนจะตกต่อเนื่องในชั่วโมงถัดไป"
+
+#: package/contents/ui/WeatherModel.qml:190
+msgid "Rain likely around %1"
+msgstr "มีโอกาสฝนตกประมาณ %1"
+
+#: package/contents/ui/WeatherModel.qml:194
+msgid "Rain likely tomorrow"
+msgstr "มีโอกาสฝนตกในวันพรุ่งนี้"
+
+#: package/contents/ui/WeatherModel.qml:214
+msgid "No connection"
+msgstr "ไม่มีการเชื่อมต่อ"
+
+#: package/contents/ui/WeatherModel.qml:228
+msgid "Current location"
+msgstr "ตำแหน่งปัจจุบัน"
+
+#: package/contents/ui/WeatherModel.qml:241
+msgid "Bangkok"
+msgstr "กรุงเทพมหานคร"
+
+#: package/contents/ui/WeatherModel.qml:345
+msgctxt "forecast day"
+msgid "Today"
+msgstr "วันนี้"
+
+#: package/contents/ui/configGeneral.qml:41
+msgid "Search failed. Check your connection."
+msgstr "ค้นหาไม่สำเร็จ โปรดตรวจสอบการเชื่อมต่อ"
+
+#: package/contents/ui/configGeneral.qml:49
+msgid "No places found."
+msgstr "ไม่พบสถานที่"
+
+#: package/contents/ui/configGeneral.qml:52
+msgid "Search failed."
+msgstr "ค้นหาไม่สำเร็จ"
+
+#: package/contents/ui/configGeneral.qml:63
+msgid "Location:"
+msgstr "ตำแหน่ง:"
+
+#: package/contents/ui/configGeneral.qml:64
+msgid "Detect my location automatically (by IP address)"
+msgstr "ตรวจหาตำแหน่งของฉันอัตโนมัติ (จากที่อยู่ IP)"
+
+#: package/contents/ui/configGeneral.qml:70
+msgid "%1  (%2, %3)"
+msgstr "%1  (%2, %3)"
+
+#: package/contents/ui/configGeneral.qml:71
+msgid "No place chosen yet"
+msgstr "ยังไม่ได้เลือกสถานที่"
+
+#: package/contents/ui/configGeneral.qml:77
+msgid "Find a place:"
+msgstr "ค้นหาสถานที่:"
+
+#: package/contents/ui/configGeneral.qml:81
+msgid "City name, e.g. Bangkok"
+msgstr "ชื่อเมือง เช่น กรุงเทพ"
+
+#: package/contents/ui/configGeneral.qml:86
+msgid "Search"
+msgstr "ค้นหา"
+
+#: package/contents/ui/configGeneral.qml:130
+msgid "Temperature:"
+msgstr "อุณหภูมิ:"
+
+#: package/contents/ui/configGeneral.qml:131
+msgid "Celsius (°C)"
+msgstr "เซลเซียส (°C)"
+
+#: package/contents/ui/configGeneral.qml:131
+msgid "Fahrenheit (°F)"
+msgstr "ฟาเรนไฮต์ (°F)"
+
+#: package/contents/ui/configGeneral.qml:135
+msgid "Wind speed:"
+msgstr "ความเร็วลม:"
+
+#: package/contents/ui/configGeneral.qml:136
+msgid "km/h"
+msgstr "กม./ชม."
+
+#: package/contents/ui/configGeneral.qml:136
+msgid "mph"
+msgstr "ไมล์/ชม."
+
+#: package/contents/ui/configGeneral.qml:136
+msgid "m/s"
+msgstr "ม./วิ"
+
+#: package/contents/ui/configGeneral.qml:140
+msgid "Pressure:"
+msgstr "ความกดอากาศ:"
+
+#: package/contents/ui/configGeneral.qml:141
+msgid "Millibars (mb)"
+msgstr "มิลลิบาร์ (mb)"
+
+#: package/contents/ui/configGeneral.qml:141
+msgid "Inches of mercury (in)"
+msgstr "นิ้วปรอท (in)"
+
+#: package/contents/ui/configGeneral.qml:145
+msgid "Update every:"
+msgstr "อัปเดตทุก:"
+
+#: package/contents/ui/configGeneral.qml:149
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "%1 นาที"
+
+#: package/contents/ui/configGeneral.qml:157
+msgid "In the panel show:"
+msgstr "แสดงบนพาเนล:"
+
+#: package/contents/ui/configGeneral.qml:158
+msgid "Icon, temperature and condition"
+msgstr "ไอคอน อุณหภูมิ และสภาพอากาศ"
+
+#: package/contents/ui/configGeneral.qml:158
+msgid "Icon and temperature"
+msgstr "ไอคอนและอุณหภูมิ"
+
+#: package/contents/ui/configGeneral.qml:162
+msgid "Board theme:"
+msgstr "ธีมของบอร์ด:"
+
+#: package/contents/ui/configGeneral.qml:163
+msgid "Follow Plasma colours"
+msgstr "ตามสีของ Plasma"
+
+#: package/contents/ui/configGeneral.qml:163
+msgid "Light"
+msgstr "สว่าง"
+
+#: package/contents/ui/configGeneral.qml:163
+msgid "Dark"
+msgstr "มืด"
+
+#: package/contents/ui/configGeneral.qml:166
+msgid "Acrylic tint:"
+msgstr "ความทึบของอะคริลิก:"
+
+#: package/contents/ui/configGeneral.qml:181
+msgid ""
+"Lower values let more of the blurred desktop show through. The blur itself "
+"is drawn by KWin: keep the Blur desktop effect on and use a Plasma style "
+"with translucent popups."
+msgstr ""
+"ค่าน้อยจะเห็นเดสก์ท็อปที่เบลอทะลุผ่านมากขึ้น การเบลอวาดโดย KWin: "
+"เปิดเอฟเฟกต์ Blur ไว้ และใช้ธีม Plasma ที่ป๊อปอัปโปร่งแสง"
+
+#: package/contents/ui/configGeneral.qml:185
+msgid "Board:"
+msgstr "บอร์ด:"
+
+#: package/contents/ui/configGeneral.qml:186
+msgid "Show the clock at the top, like the Windows Widgets board"
+msgstr "แสดงนาฬิกาด้านบน เหมือนบอร์ดวิดเจ็ตของ Windows"
+
+#: package/contents/ui/configGeneral.qml:190
+msgid "Forecast opens on:"
+msgstr "เปิดการพยากรณ์ที่:"
+
+#: package/contents/ui/main.qml:51
+msgctxt "web search query"
+msgid "weather"
+msgstr "สภาพอากาศ"
+
+#: package/contents/ui/main.qml:69
+msgid "High %1  Low %2"
+msgstr "สูงสุด %1  ต่ำสุด %2"
+
+#: package/contents/ui/main.qml:89
+msgid "Show in °F"
+msgstr "แสดงเป็น °F"
+
+#: package/contents/config/config.qml:6
+msgid "General"
+msgstr "ทั่วไป"
