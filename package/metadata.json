@@ -1,0 +1,22 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "patchon-t"
+            }
+        ],
+        "Category": "Environment and Weather",
+        "Description": "Weather in the panel and a weather card in the style of Windows 11",
+        "Description[th]": "สภาพอากาศบนพาเนล พร้อมการ์ดสภาพอากาศสไตล์ Windows 11",
+        "EnabledByDefault": true,
+        "Icon": "weather-few-clouds",
+        "Id": "com.github.patchont.winweather",
+        "License": "MIT",
+        "Name": "Windows Weather",
+        "Name[th]": "สภาพอากาศ (สไตล์ Windows)",
+        "Version": "1.0.0",
+        "Website": "https://github.com/patchon-t/Widget-Weather-kde"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

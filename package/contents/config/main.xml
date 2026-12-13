@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="autoLocation" type="Bool"><default>true</default></entry>
+    <entry name="locationName" type="String"><default></default></entry>
+    <entry name="latitude" type="Double"><default>13.7563</default></entry>
+    <entry name="longitude" type="Double"><default>100.5018</default></entry>
+    <!-- 0 = Celsius, 1 = Fahrenheit -->
+    <entry name="temperatureUnit" type="Int"><default>0</default></entry>
+    <!-- 0 = km/h, 1 = mph, 2 = m/s -->
+    <entry name="windUnit" type="Int"><default>0</default></entry>
+    <!-- 0 = hPa, 1 = inHg -->
+    <entry name="pressureUnit" type="Int"><default>0</default></entry>
+    <entry name="refreshMinutes" type="Int"><default>15</default></entry>
+    <!-- 0 = icon + temperature + condition (Windows 11 centered taskbar), 1 = icon + temperature -->
+    <entry name="panelStyle" type="Int"><default>0</default></entry>
+    <entry name="showBoardHeader" type="Bool"><default>true</default></entry>
+    <!-- 0 = follow the Plasma colour scheme, 1 = light, 2 = dark -->
+    <entry name="boardTheme" type="Int"><default>0</default></entry>
+    <!-- opacity of the acrylic tint, percent -->
+    <entry name="acrylicOpacity" type="Int"><default>72</default></entry>
+    <entry name="defaultTab" type="Int"><default>0</default></entry>
+  </group>
+</kcfg>
